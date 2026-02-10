@@ -1,0 +1,44 @@
+INFO:root:Planilha carregada com sucesso: CONTROLE ENTREGAVEIS.xlsx
+INFO:root:Tarefa processada: {'tarefa': 'pgto vale trnsp', 'frequencia': 'mensal_sem_dia', 'data_limite': 26, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'plano de saude emitidos', 'frequencia': 'mensal_sem_dia', 'data_limite': 25, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'odonto', 'frequencia': 'mensal_sem_dia', 'data_limite': 12, 'evidencia_obrigatoria': False, 'status': 'PRÓXIMO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'VR', 'frequencia': 'mensal_sem_dia', 'data_limite': 30, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'checagem de previsão de ferias', 'frequencia': 'mensal_sem_dia', 'data_limite': 15, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'adiantamento', 'frequencia': 'mensal_sem_dia', 'data_limite': 20, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'folha', 'frequencia': 'mensal_sem_dia', 'data_limite': 27, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'confencias e envio ao financeiro das dobras e hr extra', 'frequencia': 'mensal_sem_dia', 'data_limite': 'diariamente', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'checar o controle de ponto', 'frequencia': 'mensal_sem_dia', 'data_limite': 'diariamente', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'curriculos', 'frequencia': 'mensal_sem_dia', 'data_limite': 'diariamente', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'apontamento das não contrataçoes das entrevistas', 'frequencia': 'mensal_sem_dia', 'data_limite': 'diariamente', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'resumo de pendencias', 'frequencia': 'mensal_sem_dia', 'data_limite': 'semanalmente', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'atualizaçao de planilhas de controle beneficios', 'frequencia': 'mensal_sem_dia', 'data_limite': 'diariamente', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'fechamento das refeicoes', 'frequencia': 'mensal_sem_dia', 'data_limite': 26, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'cobrar da farmacia', 'frequencia': 'mensal_sem_dia', 'data_limite': 30, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'isbet', 'frequencia': 'mensal_sem_dia', 'data_limite': 30, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'fechamento medicina do trabalho', 'frequencia': 'mensal_sem_dia', 'data_limite': 22, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'cobrar ponto mais', 'frequencia': 'mensal_sem_dia', 'data_limite': 14, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'checagem da limpeza da fabrica', 'frequencia': 'mensal_sem_dia', 'data_limite': 'quinzenalmente ', 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'sindicato laboral', 'frequencia': 'mensal_sem_dia', 'data_limite': 10, 'evidencia_obrigatoria': False, 'status': 'VENCIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'comissão do time interno', 'frequencia': 'mensal_sem_dia', 'data_limite': 28, 'evidencia_obrigatoria': False, 'status': 'EM DIA', 'logs': []}
+INFO:root:Planilha carregada com sucesso: CONTROLE ENTREGAVEIS.xlsx
+INFO:root:Tarefa processada: {'tarefa': 'pgto vale trnsp', 'frequencia': 'mensal_sem_dia', 'data_limite': 26.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'plano de saude emitidos', 'frequencia': 'mensal_sem_dia', 'data_limite': 25.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'odonto', 'frequencia': 'mensal_sem_dia', 'data_limite': 12.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'VR', 'frequencia': 'mensal_sem_dia', 'data_limite': 30.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'checagem de previsão de ferias', 'frequencia': 'mensal_sem_dia', 'data_limite': 15.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'adiantamento', 'frequencia': 'mensal_sem_dia', 'data_limite': 20.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'folha', 'frequencia': 'mensal_sem_dia', 'data_limite': 27.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'confencias e envio ao financeiro das dobras e hr extra', 'frequencia': 'diario', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'checar o controle de ponto', 'frequencia': 'diario', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'curriculos', 'frequencia': 'diario', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'apontamento das não contrataçoes das entrevistas', 'frequencia': 'diario', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'resumo de pendencias', 'frequencia': 'mensal_sem_dia', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'atualizaçao de planilhas de controle beneficios', 'frequencia': 'diario', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'fechamento das refeicoes', 'frequencia': 'mensal_sem_dia', 'data_limite': 26.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'cobrar da farmacia', 'frequencia': 'mensal_sem_dia', 'data_limite': 30.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'isbet', 'frequencia': 'mensal_sem_dia', 'data_limite': 30.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'fechamento medicina do trabalho', 'frequencia': 'mensal_sem_dia', 'data_limite': 22.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'cobrar ponto mais', 'frequencia': 'mensal_sem_dia', 'data_limite': 14.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'checagem da limpeza da fabrica', 'frequencia': 'mensal_sem_dia', 'data_limite': nan, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'sindicato laboral', 'frequencia': 'mensal_sem_dia', 'data_limite': 10.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}
+INFO:root:Tarefa processada: {'tarefa': 'comissão do time interno', 'frequencia': 'mensal_sem_dia', 'data_limite': 28.0, 'evidencia_obrigatoria': False, 'status': 'INDEFINIDO', 'logs': []}

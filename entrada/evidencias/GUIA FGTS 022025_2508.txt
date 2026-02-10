@@ -1,0 +1,1 @@
+{'tarefa_sugerida': 'IMpostos mensais  (FGTS VLA)', 'score_confianca': 0.9, 'justificativa': 'O documento refere-se ao pagamento do FGTS, que é um imposto mensal.', 'colaborador': '', 'tipo_documento': 'Guia do FGTS Digital', 'data_documento': '2025-03-14', 'resumo': 'Guia do FGTS Digital para pagamento até 20/03/2025, no valor de R$ 36.589,08, referente à competência 02/2025.'}

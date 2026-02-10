@@ -1,0 +1,39 @@
+# ---------------- DataFrame & Semáforo ----------------
+df_view = pd.DataFrame(filtradas)
+
+# 💡 Adiciona coluna de debug: dias_restantes para validação visual
+from datetime import datetime
+from scripts.monitoramento.historico_entregas import periodo_e_janela
+from zoneinfo import ZoneInfo
+
+TZ = ZoneInfo("America/Sao_Paulo")
+hoje = datetime.now(TZ)
+
+def calcular_dias_restantes(row):
+    try:
+        _, _, fim = periodo_e_janela(row["frequencia"], hoje)
+        return round((fim - hoje).total_seconds() / 86400, 1)
+    except Exception:
+        return None
+
+df_view["dias_restantes"] = df_view.apply(calcular_dias_restantes, axis=1)
+
+cor_map = {
+    "Atrasado": "#ff6961",
+    "Próximo a data execução - 5 dias": "#ffd966",
+    "Próximo a data execução - 2 dias": "#ffec99",
+    "Próximo a data execução - 1 dias": "#fff5cc",
+    "Em dia": "#b6d7a8"
+}
+
+def color_status(row):
+    return [
+        f"background-color: {cor_map.get(row['status'], 'transparent')}" if col == 'status' else ""
+        for col in row.index
+    ]
+
+st.dataframe(
+    df_view.style.apply(color_status, axis=1),
+    use_container_width=True,
+    height=400
+)

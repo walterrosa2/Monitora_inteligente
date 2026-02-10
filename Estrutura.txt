@@ -1,0 +1,20 @@
+alplastic_app/
+├── app.py                     # Arquivo principal do front-end
+├── pages/
+│   ├── Monitoramento.py       # Exibe tarefas e status
+│   ├── Analisador.py          # Upload e classificação de documentos
+│   ├── Alertas.py             # Logs e configuração de alertas
+│   └── Chat.py                # Interface conversacional com a IA
+├── scripts/                   # Seus scripts atuais
+│   ├── monitoramento/
+│   ├── evidencias/
+│   ├── comunicacao/
+│   └── chat/
+├── config/
+│   ├── email_config.json
+│   └── destinatarios.json
+├── logs/
+│   ├── monitoramento.log
+│   ├── comunicacao.log
+│   └── chat.log
+└── CONTROLE ENTREGAVEIS.xlsx

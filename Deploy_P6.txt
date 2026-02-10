@@ -1,0 +1,16 @@
+- apague estes itens:
+
+dados/
+
+evidencias.jsonl (registros de evidências processadas)
+
+historico_entregas.jsonl (histórico por período/frequência)
+
+vectordb/
+
+metadata.json (espelho das evidências)
+
+index.faiss (se estiver usando busca vetorial local; em telas “IA Local/Chat Documentos”)
+
+logs/ (opcional, para recomeçar os logs do zero)
+

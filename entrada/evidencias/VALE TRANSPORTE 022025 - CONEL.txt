@@ -1,0 +1,1 @@
+{'tarefa_sugerida': 'Pagamento de Vale Transporte', 'score_confianca': 0.95, 'justificativa': "O documento menciona explicitamente 'PAGAMENTO REFERENTE A AQUISIGAO DE VALE TRANSPORTE'.", 'colaborador': '', 'tipo_documento': 'Recibo de Pagamento', 'data_documento': '2025-02-21', 'resumo': 'Recibo de pagamento referente à aquisição de vale transporte no valor de R$ 3.352,50.'}

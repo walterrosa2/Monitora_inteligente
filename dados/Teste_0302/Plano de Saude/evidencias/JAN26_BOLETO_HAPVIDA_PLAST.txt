@@ -1,0 +1,1 @@
+{'tarefa_sugerida': 'Plano de Saúde', 'score_confianca': 0.9, 'justificativa': "O documento é um boleto relacionado ao plano de saúde, encontrado na pasta 'Plano de Saude'.", 'colaborador': '', 'tipo_documento': 'Boleto', 'data_documento': '2026-01-30', 'resumo': 'Boleto de pagamento do plano de saúde Hapvida com vencimento em 30/01/2026, valor de R$ 839,36.'}

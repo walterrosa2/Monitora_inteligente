@@ -1,0 +1,25 @@
+import pandas as pd
+import os
+
+def atualizar_status_planilha(caminho: str, tarefas: list[dict]) -> bool:
+    if not os.path.exists(caminho):
+        print(f"❌ Planilha não encontrada: {caminho}")
+        return False
+
+    try:
+        df = pd.read_excel(caminho, sheet_name='Planilha1')
+
+        for i, row in df.iterrows():
+            nome_tarefa = str(row.get('TAREFA', '')).strip().lower()
+            for tarefa in tarefas:
+                if tarefa['tarefa'].strip().lower() == nome_tarefa:
+                    df.at[i, 'STATUS'] = tarefa.get('status', '')
+                    df.at[i, 'EVIDENCIA (S/N)'] = 'S' if tarefa.get('evidencia_encontrada') else 'N'
+
+        df.to_excel(caminho, index=False, sheet_name='Planilha1')
+        print(f"✅ Planilha atualizada: {caminho}")
+        return True
+
+    except Exception as e:
+        print(f"❌ Erro ao atualizar planilha: {e}")
+        return False

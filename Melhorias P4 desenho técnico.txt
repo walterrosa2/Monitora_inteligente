@@ -1,0 +1,172 @@
+✅ MELHORIA 01 – Substituir LLM Local por OpenAI para consultas de documentos
+📌 Contexto:
+
+Atualmente a resposta às perguntas sobre documentos é feita com phi-2.gguf local, usando FAISS + SentenceTransformer. Isso gera lentidão e exige hardware local compatível.
+
+🔍 Crítica Técnica:
+
+A estrutura já está preparada para filtragem por colaborador, tipo e data.
+
+Precisamos substituir a etapa de chamada do llm() local pela função consultar_ia() (OpenAI).
+
+A função já aceita um contexto e uma pergunta, o que encaixa perfeitamente na lógica atual.
+
+✅ Ajustes sugeridos:
+
+Reaproveitar os filtros de chat_llm_local.py, mas usar a função consultar_ia() em vez do llm().
+
+Gerar o contexto como string contendo os metadados e resumo dos documentos.
+
+O prompt da OpenAI já está bem configurado para interpretar esses dados como documentos RH/DP.
+
+✅ MELHORIA 02 – Tela para Filtrar e Visualizar Registros Lidos (Evidências)
+📌 Contexto:
+
+Usuário deseja ver o histórico completo dos documentos analisados, independente da pasta original.
+
+🔍 Crítica Técnica:
+
+A estrutura do arquivo exportador_streamlit.py já implementa exatamente isso para exportação.
+
+Basta reaproveitar a lógica de filtragem existente e exibir os dados na tela em forma de st.dataframe.
+
+✅ Ajustes sugeridos:
+
+Criar um novo menu chamado "📁 Histórico de Documentos" no sidebar.
+
+Reutilizar o mesmo metadata.json e filtros de exportador_streamlit.py.
+
+Exibir na tela com:
+
+st.dataframe(df_filtrado)
+st.download_button("📥 Baixar como Excel", ...)
+
+
+Possibilitar, futuramente, clique para enviar documento à IA (via botão por linha).
+
+✅ MELHORIA 03 – Corrigir Lógica da Indexação + Adicionar Feedback Visual
+📌 Contexto:
+
+Evitar chamadas desnecessárias à indexação e informar visualmente ao usuário o progresso.
+
+🔍 Crítica Técnica:
+
+Atualmente a indexação ocorre:
+
+Ao rodar indexador_llm_local.py manualmente
+
+Indiretamente no watchdog ao detectar novo arquivo
+
+Não há feedback em tela no botão de indexação.
+
+✅ Ajustes sugeridos:
+
+Criar função indexar_evidencias() reutilizando lógica de indexador_llm_local.py.
+
+Em Streamlit, mostrar loading com:
+
+with st.spinner("Indexando documentos..."):
+    indexar_evidencias()
+st.success("Indexação concluída!")
+
+
+Garantir que só ocorra indexação:
+
+No botão manual
+
+Após novo arquivo que ainda não está na base (json_ja_existente() já faz isso)
+
+✅ MELHORIA 04 – Detectar e processar arquivos já existentes na pasta (não extraídos ainda)
+📌 Contexto:
+
+Atualmente, se o arquivo já estiver na pasta antes de iniciar o monitoramento, ele pode não ser extraído.
+
+🔍 Crítica Técnica:
+
+Em observador_watchdog.py, na função iniciar_monitoramento, os arquivos já presentes na pasta são listados e enviados para o processar_arquivo().
+
+Porém, não há verificação se já foram extraídos (existência do .txt ou do registro em evidencias.jsonl).
+
+✅ Ajustes sugeridos:
+
+Dentro do iniciar_monitoramento(), modificar lógica para:
+
+if not json_ja_existente(caminho_arquivo):
+    processar_arquivo(caminho_arquivo, tarefas)
+else:
+    log_evento("ignorado", f"Arquivo já processado (pelo conteúdo): {caminho_arquivo}")
+
+
+Isso evita reindexar ou reativar processamento de evidências já existentes.
+
+🧱 Bloco 1: Substituição da LLM Local por OpenAI (Melhoria 01)
+
+Arquivo-alvo: chat_llm_local.py (novo nome sugerido: chat_ia_openai.py)
+
+ Criar novo script chat_ia_openai.py replicando layout de filtros e interface de chat_llm_local.py
+
+ Substituir chamada llm(prompt) por consultar_ia(pergunta, contexto)
+
+ Reaproveitar filtros: tipo, colaborador, data, nome do arquivo
+
+ Gerar contexto a partir do metadata.json filtrado
+
+Benefício: interface rápida, leve e moderna, usando a GPT-4o
+
+🧱 Bloco 2: Nova tela no Streamlit com histórico de documentos (Melhoria 02)
+
+Arquivo-alvo: chat_llm_local.py ou main.py com menu == "📁 Histórico de Documentos"
+
+ Reutilizar código de exportador_streamlit.py
+
+ Criar nova aba visualizando metadata.json
+
+ Permitir exportar como Excel
+
+ Preparar para no futuro: botão "consultar IA sobre este documento"
+
+Benefício: centralização e transparência das evidências já lidas
+
+🧱 Bloco 3: Correção da lógica de indexação e feedback visual (Melhoria 03)
+
+Arquivos afetados: indexador_llm_local.py, main.py
+
+ Centralizar lógica da função indexar_evidencias() em um módulo utilitário
+
+ Adicionar botão "📌 Rodar indexação manual" com st.spinner e st.success
+
+ Garantir que a indexação automática ocorra apenas:
+
+Ao processar um arquivo novo via monitoramento
+
+Ou manualmente via botão
+
+Benefício: controle do momento de indexar + transparência para o usuário
+
+🧱 Bloco 4: Ajustes no monitoramento para detectar arquivos já existentes (Melhoria 04)
+
+Arquivo: observador_watchdog.py
+
+ Ajustar iniciar_monitoramento() para:
+
+if not json_ja_existente(caminho_arquivo):
+    processar_arquivo(caminho_arquivo, tarefas)
+
+
+ Isso impede que arquivos antigos (mas já extraídos) sejam retrabalhados
+
+Benefício: economia de processamento e limpeza na estrutura de arquivos
+
+🧱 Bloco 5: Modularização para facilitar manutenção
+
+ Mover lógica comum de filtragem (filtrar_metadata) para utils.py
+
+ Centralizar chamada consultar_ia(pergunta, contexto) com log de uso
+
+✅ Resumo da Sequência Final
+Etapa	Descrição	Status
+Bloco 1	Migrar consultas para OpenAI	🔜
+Bloco 2	Criar tela de histórico completo	🔜
+Bloco 3	Corrigir indexação e adicionar feedback visual	🔜
+Bloco 4	Corrigir monitoramento de arquivos existentes	🔜
+Bloco 5	Modularização e limpeza geral

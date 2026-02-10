@@ -1,0 +1,6 @@
+{
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "from": "user@gmail.com",
+    "password": "app_password_here"
+}

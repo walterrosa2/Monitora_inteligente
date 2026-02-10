@@ -1,0 +1,15 @@
+st.sidebar.header("🔍 Filtros")
+    colabs = st.sidebar.multiselect("Colaboradores", sorted(df['colaborador'].dropna().unique()))
+    tipos = st.sidebar.multiselect("Tipo de Documento", sorted(df['tipo'].dropna().unique()))
+    datas = st.sidebar.date_input("Período", [])
+
+    df_filtrado = df.copy()
+    if colabs:
+        df_filtrado = df_filtrado[df_filtrado['colaborador'].isin(colabs)]
+    if tipos:
+        df_filtrado = df_filtrado[df_filtrado['tipo'].isin(tipos)]
+    if isinstance(datas, (list, tuple)) and len(datas) == 2:
+        df_filtrado = df_filtrado[
+            (df_filtrado['data_documento'] >= pd.to_datetime(datas[0])) &
+            (df_filtrado['data_documento'] <= pd.to_datetime(datas[1]))
+        ]

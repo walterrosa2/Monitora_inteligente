@@ -1,0 +1,22 @@
+# --- Interface Web ---
+streamlit
+
+# --- IA via API OpenAI ---
+openai
+python-dotenv
+
+# --- Manipulação e análise de dados ---
+pandas
+openpyxl
+numpy
+
+# --- Leitura de PDFs e OCR ---
+pdfplumber
+pytesseract
+pdf2image
+pillow
+
+# --- Monitoramento de pastas ---
+watchdog
+
+# --- Envio de e-mails (SMTP) ---

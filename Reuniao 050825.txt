@@ -1,0 +1,7 @@
+Mandar email perguntanto se foi feito ou não  - alerta (responder copia para todos)*pegar corpo do email
+
+ajustar para atualizar a tarefa manual quando não tiver evidencia
+
+analisar como está sendo feito a atualização do bd através da planilha
+
+

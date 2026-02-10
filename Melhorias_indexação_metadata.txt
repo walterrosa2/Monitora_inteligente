@@ -1,0 +1,27 @@
+Composição do conteúdo dos campos metadata:
+ID: Nome da pasta em que está contido, mais o nome do arquivo e um contador com base na quantidade de arquivos contidos na pasta (pasta_nomedoarquivo_sequencial)  ***Buscar a melhor forma de buscar esse numero do arquivo, se pela quantidade de arquivos contidos ou mesmo através da detecção do ultimo arquivo e assim um incremental +1
+
+TIPO: Iremos incrementar no retorno do agente openai a informação sobre o tipo de documento, assim usaremos essa informação.
+
+COLABORADOR: Iremos incrementar no retorno do agente openai a informação sobre o coladorador, caso o documento contenha essa informação, assim podemos registrar nessa variável COLABORADOR
+
+DATA_DOCUMENTO: Iremos incrementar no retorno do agente openai a informação sobre a data real do documento, caso o documento contenha essa informação, assim podemos registrar nessa variável DATA_DOCUMENTO
+
+ORIGEM_ARQUIVOS: Mantêm a lógica atual
+
+RESUMO_TEXTO: Iremos incrementar no retorno do agente openai a informação com resumo do conteúdo do arquivo,  assim podemos registrar nessa variável RESUMO_TEXTO
+
+TEXTO_ORIGINAL: É o próprio conteúdo do arquivo, ou seja, podemos pegar o próprio arquivo texto usado para enviar a openai
+
+
+Quando um PDF/Excel cai na pasta monitorada, ele é lido (extrair_texto_pdf / extrair_texto_excel).
+
+O texto bruto extraído é enviado para a função interpretar_com_ia, junto com os nomes das tarefas.
+
+A IA classifica e retorna:
+
+{
+  "tarefa_sugerida": "Impostos mensais (INSS, FGTS)",
+  "score_confianca": 0.9,
+  "justificativa": "O documento é uma Guia do FGTS Digital..."
+}

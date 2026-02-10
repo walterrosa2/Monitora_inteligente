@@ -1,0 +1,24 @@
+- A aplicação ao ser executada precisa iniciar o monitoramento das pastas indicadas no arquivo "CONTROLE ENTREGAVEIS", coluna "ENDEREÇO PASTA". O objetivo é que ao ser disponibilizado algumas das evidências listadas, a aplicação já identifique, acione a extração dos dados (quando pdf) e faça a atualização do controle do status (opções: Em dia, Atrasado, Próximo a data execução, ...).
+- Controle dos status conforme regras, atualizar a planilha coluna "STATUS" e também o banco de dados:
+Em dia, 
+Atrasado, 
+Próximo a data execução - 1 dias,
+Próximo a data execução - 2 dias,
+Próximo a data execução - 5 dias.
+A frequencia do controle deve ser de acordo com a frequencia da coluna "FREQUENCIA", ou seja, a "FREQUENCIA" igual a "semanalmente" deve verificar semanalmente, já a frequencia "quinzenalmente" deve atualizar quinzenalmente, por exemplo.
+- A coluna "TIPO EVIDENCIA" será para que tenhamos listado o tipo de evidencia, ou seja, qual tipo de arquivo será disponibilizado na pasta indicada em "ENDEREÇO PASTA"
+- No fronte temos a navegação "Upload e Classificação de Evidências", precisamos ajustar:
+-- O monitoramento da pasta será automática, ou seja, ao fazer salvamento na pasta indicada então já é detectado e segue o fluxo da identificação do documento e tarefa
+-- quando fizer monitoramento automático será necessário salvar o arquivo retorno openai (em texto) em uma pasta nome "evidencias" dentro da mesma pasta, com mesmo nome do arquivo origem, assim facilitará conferência
+-- Será possivel também fazer a avaliação do documento manualmente usando o botão da navegação conforme já esta funcionando
+-- Será necessário colocar o resultado da avaliação do arquivo na tela, ou seja, mostrar as tags de forma visual e de facil entendimento ao usuário
+{
+  "tarefa_sugerida": "Impostos mensais  (INSS, FGTS)",
+  "score_confianca": 1.0,
+  "justificativa": "O documento é uma Guia do FGTS Digital, que está relacionada ao recolhimento de impostos mensais, especificamente o FGTS."
+}
+- O envio de alertas poderá ser manual e também automatizado, ou seja, diariamente é verificado se para aquela frequencia da coluna "FREQUENCIA" já foi detectado os arquivos, senão envia email conforme coluna "STATUS", verificar se o alerta será "Próximo a data execução - 1 dias", ou "Próximo a data execução - 5 dias", etc...
+- O envio manual poderá ser disparado pelo botão "Processar Alertas Agora" e assim faz a varredura do que já foi lido e checa colunas "FREQUENCIA" e "STATUS"
+- A navegação "Chat com IA" não está respondendo ao digitar prompt e dar enter.
+- Senão vamos ter banco nesse primeiro momento, então usaremos a planilha, com algumas novas colunas: período da detecção evidencia (dia, semana, quinzena ou mês)
+ 

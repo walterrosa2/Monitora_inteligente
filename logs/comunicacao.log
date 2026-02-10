@@ -1,0 +1,24 @@
+
+
+===== INÍCIO [2025-10-08 17:41:45.565690] =====
+[DEBUG] Tarefa: Certidão negativa | Status: Entregue
+[DEBUG] Status não exige alerta. Pulando...
+[DEBUG] Tarefa: Pagamento PO (Plano Odonto ) | Status: Próximo a data execução - 5 dias
+[ERROR] Pagamento PO (Plano Odonto ) | Nenhum destinatário configurado
+[DEBUG] Tarefa: Bolsa estagio | Status: Entregue
+[DEBUG] Status não exige alerta. Pulando...
+[DEBUG] Tarefa: Resumo folha | Status: Entregue
+[DEBUG] Status não exige alerta. Pulando...
+===== FIM DO PROCESSAMENTO =====
+
+
+===== INÍCIO [2025-10-08 17:52:16.716671] =====
+[DEBUG] Tarefa: Certidão negativa | Status: Entregue
+[DEBUG] Status não exige alerta. Pulando...
+[DEBUG] Tarefa: Pagamento PO (Plano Odonto ) | Status: Próximo a data execução - 5 dias
+[INFO] Pagamento PO (Plano Odonto ) | E-mail enviado com sucesso para walterrosa2@hotmail.com, ia@enthusconsulting.com.br
+[DEBUG] Tarefa: Bolsa estagio | Status: Entregue
+[DEBUG] Status não exige alerta. Pulando...
+[DEBUG] Tarefa: Resumo folha | Status: Entregue
+[DEBUG] Status não exige alerta. Pulando...
+===== FIM DO PROCESSAMENTO =====

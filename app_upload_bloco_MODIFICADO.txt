@@ -1,0 +1,19 @@
+# -----------------------------------------------------------------------------
+# Página 2: Upload e Classificação de Documentos
+# -----------------------------------------------------------------------------
+elif menu == "📤 Upload e Classificação de Documentos":
+    st.header("📤 Enviar Arquivo de Evidência")
+    uploaded_file = st.file_uploader("Escolha um arquivo PDF ou Excel", type=["pdf", "xlsx"])
+
+    if uploaded_file and st.session_state.tarefas:
+        caminho_temp = os.path.join("entrada", uploaded_file.name)
+        os.makedirs("entrada", exist_ok=True)
+        with open(caminho_temp, "wb") as f:
+            f.write(uploaded_file.getbuffer())
+
+        from scripts.evidencias.evidencias_handler import processar_arquivo
+        from scripts.monitoramento.atualizador_status import atualizar_status_de_todas_tarefas
+
+        processar_arquivo(caminho_temp, st.session_state.tarefas)
+        atualizar_status_de_todas_tarefas()  # ✅ Atualiza status após upload manual
+        st.success("Arquivo processado, classificado e status atualizado com sucesso!")

@@ -1,0 +1,1 @@
+{'tarefa_sugerida': 'Plano Odonto ( Recibo )', 'score_confianca': 0.9, 'justificativa': 'O documento é um boleto relacionado ao Hapvida, que pode estar associado a um plano odontológico.', 'colaborador': '', 'tipo_documento': 'Boleto', 'data_documento': '2026-01-08', 'resumo': 'Boleto de cobrança da Hapvida com vencimento em 15/01/2026, valor de R$ 399,60.'}

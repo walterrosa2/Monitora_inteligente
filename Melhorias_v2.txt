@@ -1,0 +1,7 @@
+<melhoria>
+Atualmente a atualização do status da tarefa (PLANILHA CONTROLE ENTREGÁVEIS) acontece somente quando a aplicação se inicia.
+Porém precisamos que essa atualização aconteça em 3 momentos:
+- Ao iniciar a aplicação
+- toda vez que for detectado um novo arquivo nas pastas listadas na planilha CONTROLE ENTREGÁVEIS
+- todo dia as 09:00 horas, pois temos tarefas diárias e assim o status ficará atualizado
+E o ponto importante é que essa atualização se dará SEMPRE após ter a informação de cada documento 'data_documento' oriundo dos arquivos evidencias (que estão em cada pasta dos arquivos lidos). Assim, o status ficará atualizado conforme a data real do documento, exemplo: Pagamento vale transporte referente mês 02/2025 terá 'data_documento' igual a "XX/02/2025", assim podemos alterar a status para "em dia"
