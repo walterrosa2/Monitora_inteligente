@@ -58,6 +58,7 @@ def _range_semanal(base: datetime) -> tuple[datetime, datetime]:
     return seg, sex_18
 
 def _range_quinzenal(base: datetime) -> tuple[datetime, datetime, str]:
+    from calendar import monthrange
     base = base.astimezone(TZ)
     dia = base.day
     if dia <= 15:
@@ -66,8 +67,9 @@ def _range_quinzenal(base: datetime) -> tuple[datetime, datetime, str]:
         key = f"{base.year}-{base.month:02d}-15"
     else:
         ini = base.replace(day=16, hour=0, minute=0, second=0, microsecond=0)
-        fim = base.replace(day=30, hour=18, minute=0, second=0, microsecond=0)
-        key = f"{base.year}-{base.month:02d}-30"
+        _, ultimo_dia = monthrange(base.year, base.month)
+        fim = base.replace(day=ultimo_dia, hour=18, minute=0, second=0, microsecond=0)
+        key = f"{base.year}-{base.month:02d}-{ultimo_dia}"
     return ini, fim, key
 
 def _range_mensal_dia(base: datetime, dia_alvo: int) -> tuple[datetime, datetime]:

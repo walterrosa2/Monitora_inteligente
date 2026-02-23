@@ -44,3 +44,13 @@ venv.bak/
 Thumbs.db
 
 config/email_config.json
+
+# Local Data and Logs
+logs/
+vectordb/
+dados/
+entrada/
+saida/
+scripts/monitoramento/logs/
+*.xlsx
+!CONTROLE ENTREGAVEIS.xlsx

@@ -1,0 +1,19 @@
+# --- Core & Interface ---
+streamlit
+pandas
+openpyxl
+numpy
+python-dotenv
+watchdog
+
+# --- IA & Processamento ---
+openai
+sentence-transformers
+faiss-cpu
+llama-cpp-python
+
+# --- OCR & Documentos ---
+pdfplumber
+pytesseract
+pdf2image
+pillow
